@@ -1,0 +1,40 @@
+
+# Environnements virtuels Python
+env/
+venv/
+.venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Historique local et éditeurs
+.history/
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Poids des modèles
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Configuration confidentielle
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.aws/
+*.pem
+*.ppk
+*.key
+
+# Fichiers temporaires et journaux
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
